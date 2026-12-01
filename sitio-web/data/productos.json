@@ -1,0 +1,90 @@
+[
+  {
+    "nombre": "Perforadora neumática YT27",
+    "categoria": "Perforadoras neumáticas",
+    "simbolo": "YT27",
+    "descripcion": "Equipo de perforación neumática para labores mineras. Consulte por la configuración requerida.",
+    "caracteristicas": [],
+    "imagen": null
+  },
+  {
+    "nombre": "Pie de avance FT160A",
+    "categoria": "Accesorios y pies de avance",
+    "simbolo": "FT",
+    "descripcion": "Accesorio de avance para equipos de perforación. Confirme compatibilidad al cotizar.",
+    "caracteristicas": [],
+    "imagen": null
+  },
+  {
+    "nombre": "Lubricador FY250",
+    "categoria": "Lubricación",
+    "simbolo": "FY",
+    "descripcion": "Elemento para sistemas de lubricación de equipos neumáticos. Consulte por compatibilidad.",
+    "caracteristicas": [],
+    "imagen": null
+  },
+  {
+    "nombre": "Barras integrales de perforación",
+    "categoria": "Barras de perforación",
+    "simbolo": "BI",
+    "descripcion": "Barras de perforación integral para aplicaciones mineras. Consulte por medidas y configuración.",
+    "caracteristicas": [],
+    "imagen": null
+  },
+  {
+    "nombre": "Barras cónicas de perforación",
+    "categoria": "Barras de perforación",
+    "simbolo": "BC",
+    "descripcion": "Barras cónicas para labores de perforación. Consulte por medidas y aplicación requerida.",
+    "caracteristicas": [],
+    "imagen": null
+  },
+  {
+    "nombre": "Brocas y bits de perforación",
+    "categoria": "Brocas y bits",
+    "simbolo": "BB",
+    "descripcion": "Elementos de perforación para aplicaciones mineras. Selección según requerimiento de la operación.",
+    "caracteristicas": [],
+    "imagen": null
+  },
+  {
+    "nombre": "Mangueras para aire comprimido",
+    "categoria": "Mangueras de aire",
+    "simbolo": "MA",
+    "descripcion": "Mangueras neumáticas para conducción de aire comprimido. Consulte por tipo y dimensión requerida.",
+    "caracteristicas": [],
+    "imagen": null
+  },
+  {
+    "nombre": "Uniones y conexiones Chicago",
+    "categoria": "Conexiones y acoples",
+    "simbolo": "CH",
+    "descripcion": "Conexiones tipo Chicago para aplicaciones neumáticas. Verifique la conexión requerida al cotizar.",
+    "caracteristicas": [],
+    "imagen": null
+  },
+  {
+    "nombre": "Accesorios de lubricación",
+    "categoria": "Lubricación",
+    "simbolo": "AL",
+    "descripcion": "Accesorios para aplicaciones de lubricación de equipos mineros. Consulte por requerimiento.",
+    "caracteristicas": [],
+    "imagen": null
+  },
+  {
+    "nombre": "Repuestos para perforadoras",
+    "categoria": "Repuestos de perforadoras",
+    "simbolo": "RP",
+    "descripcion": "Repuestos para equipos de perforación. Indique equipo y componente requerido para cotizar.",
+    "caracteristicas": [],
+    "imagen": null
+  },
+  {
+    "nombre": "Herramientas e insumos complementarios",
+    "categoria": "Herramientas e insumos complementarios",
+    "simbolo": "HI",
+    "descripcion": "Herramientas e insumos de apoyo para actividades mineras. Consulte por su requerimiento.",
+    "caracteristicas": [],
+    "imagen": null
+  }
+]
