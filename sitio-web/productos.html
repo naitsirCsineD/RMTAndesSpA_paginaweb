@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explora el catálogo representativo de equipos, repuestos y suministros mineros de RMT ANDES SpA. Solicita una cotización.">
+  <meta name="theme-color" content="#102b35">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:site_name" content="RMT ANDES SpA">
+  <meta property="og:title" content="Productos | RMT ANDES SpA">
+  <meta property="og:description" content="Equipos, repuestos, herramientas e insumos para la minería.">
+  <title>Productos | Catálogo minero | RMT ANDES SpA</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/catalogo.js" defer></script>
+</head>
+<body data-page="productos">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="RMT ANDES SpA, inicio"><img src="assets/icons/brand-mark.svg" width="42" height="42" alt=""><span class="brand-copy"><strong>RMT ANDES</strong><small>Recursos Minerales y Tecnologías</small></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="menu-toggle-label">Menú</span><span class="menu-icon" aria-hidden="true"></span></button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="productos.html">Productos</a><a href="servicios.html">Servicios</a><a href="nosotros.html">Nosotros</a><a class="nav-contact" href="contacto.html">Contacto <span aria-hidden="true">↗</span></a></nav>
+    </div>
+  </header>
+  <main id="contenido">
+    <section class="page-hero page-hero-products">
+      <div class="container page-hero-inner"><p class="eyebrow"><span class="eyebrow-line"></span> Catálogo comercial</p><h1>Lo que su operación <em>necesita.</em></h1><p>Una selección representativa de equipos, repuestos e insumos mineros. Consulte por disponibilidad y especificaciones para su requerimiento.</p></div>
+    </section>
+    <section class="section catalog-section">
+      <div class="container">
+        <div class="catalog-toolbar">
+          <div class="search-wrap"><label for="product-search">Buscar productos</label><div class="search-field"><span aria-hidden="true">⌕</span><input id="product-search" type="search" placeholder="Ej. perforadora, manguera…" autocomplete="off"></div></div>
+          <div class="filter-wrap"><label for="category-filter">Categoría</label><select id="category-filter"><option value="">Todas las categorías</option></select></div>
+        </div>
+        <p class="catalog-note">Catálogo referencial. Productos, características y disponibilidad se confirman al cotizar.</p>
+        <p id="catalog-status" class="catalog-status" role="status" aria-live="polite">Cargando catálogo…</p>
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+        <noscript><p class="notice-box">Activa JavaScript en tu navegador para consultar el catálogo y preparar una solicitud de cotización.</p></noscript>
+      </div>
+    </section>
+    <section class="cta-band"><div class="container cta-content"><div><p class="eyebrow">¿No encuentra lo que busca?</p><h2>Cuéntenos qué necesita para su operación.</h2></div><a class="button button-light" href="contacto.html">Solicitar orientación <span aria-hidden="true">↗</span></a></div></section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-main"><div class="footer-brand"><a class="brand brand-footer" href="index.html"><img src="assets/icons/brand-mark.svg" width="42" height="42" alt=""><span class="brand-copy"><strong>RMT ANDES</strong><small>Recursos Minerales y Tecnologías</small></span></a><p>Equipamiento, tecnología y servicios para la minería.</p></div><div class="footer-column"><h2>Explorar</h2><a href="productos.html">Productos</a><a href="servicios.html">Servicios</a><a href="nosotros.html">Nosotros</a></div><div class="footer-column"><h2>Contacto</h2><a href="mailto:recursosminerales.andes@gmail.com">Correo comercial</a><span>La Serena, Región de Coquimbo</span><a href="contacto.html">Más información <span aria-hidden="true">↗</span></a></div></div>
+    <div class="container footer-bottom"><span>© <span data-current-year>2026</span> RMT ANDES SpA</span><span>Recursos Minerales y Tecnologías Andes SpA · Chile</span></div>
+  </footer>
+</body>
+</html>
